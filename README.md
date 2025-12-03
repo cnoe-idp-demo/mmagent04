@@ -1,6 +1,6 @@
 # Strands Agent with AWS Secrets Manager
 
-## AWS Secrets Manager Utility
+## AWS Secrets Manager Utility s
 
 The `utils.py` module provides a simple interface to fetch secrets from AWS Secrets Manager.
 
